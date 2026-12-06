@@ -3,7 +3,7 @@ theme = "LoveIt"
 title = "Tobias"
 
 defaultContentLanguage = "en"
-languageCode = "en"
+locale = "en"
 languageName = "English"
 hasCJKLanguage = false
 
